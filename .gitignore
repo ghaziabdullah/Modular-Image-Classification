@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+
+# Datasets
+data/
+
+# Model files
+*.pth
+*.onnx
+
+# OS
+.DS_Store
